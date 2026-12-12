@@ -40,7 +40,9 @@ This discussion will cover how AI is shaping business strategy, what it takes to
 
 ## AI in Action Awards Friday Seminar Series
 
-The *AI in Action Awards Friday Seminar Series* features GWSB award recipients sharing practical AI work in teaching, research, and operations. Sessions are held in Duquès Hall 650. All times are Eastern Time. The schedule is subject to change.
+The *AI in Action Awards Friday Seminar Series* features GWSB award recipients sharing practical AI work in teaching, research, and operations. Sessions are held in Duquès Hall 650. All times are Eastern Time. The schedule is subject to change.  
+
+To watch the seminar videos via Google Drive, please request access and/or reach out to Katie Frisoli.
 
 | Date | Time | Presenter | Presentation | Slides | Recording |
 |------|------|-----------|--------------|--------|-----------|
@@ -55,4 +57,4 @@ The *AI in Action Awards Friday Seminar Series* features GWSB award recipients s
 | November 13, 2026 | 12:30-1:30 p.m. | Cameron Stopak | AI for School Ranking Analytics | [Click Here](https://docs.google.com/presentation/d/1STKwXe9OBIIUClHbUzI8jmm9PwtT_9FK/edit?usp=drive_link&ouid=100151748036949882924&rtpof=true&sd=true) | [Click Here](https://drive.google.com/file/d/1E8Hi1LgPI0Fyrxtbbk0p5sbnbzhjvGHf/view?usp=drive_web) |
 | November 20, 2026 | 12:30-1:00 p.m. | Oded Rozenbaum | Ollie the AI Teaching Assistant | [Click Here](webinar_slides/Virtual_TA_Slides.pdf) | [Click Here](https://drive.google.com/file/d/19WXjlh32OISO7K6z0rE8OWpALfbBjdxN/view?usp=drive_web) |
 | December 4, 2026 | 12:30-1:30 p.m. | Yixin Lu | Vibe Coding in the Business Classroom | [Click Here](webinar_slides/vibe_coding_ylu_dec_4.pdf) | [Click Here](https://drive.google.com/file/d/1J9rn73IIYWj0Egpcb6O3jOkxeTiHYz_Y/view?usp=drive_web) |
-| December 11, 2026 | 12:30-1:30 p.m. | Rodimiro Rodrigo | International Business in the AI-Augmented Workplace | — | — |
+| December 11, 2026 | 12:30-1:30 p.m. | Rodimiro Rodrigo | International Business in the AI-Augmented Workplace | [Click Here](webinar_slides/IBUS3001_ai_in_action_seminar.pdf) | — |
