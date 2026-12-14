@@ -37,6 +37,7 @@ Virtual via Zoom
 This discussion will cover how AI is shaping business strategy, what it takes to put AI into practice within organizations and how students and professionals can prepare for the future of work.
 * [Register for the webinar](https://connect.gwu.edu/site/Calendar?id=134192&view=Detail)
 * [Read the blog](https://agussudjianto.substack.com/p/when-ai-can-do-the-work-what-is-left)
+* [Watch the recording](https://youtu.be/mlKgSAOktSo)
 
 ## AI in Action Awards Friday Seminar Series
 
