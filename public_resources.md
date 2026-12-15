@@ -10,7 +10,7 @@
 ## AI teaching practices and educational resources
 
 - [Artificial Intelligence Teaching Toolkit](https://cndls.georgetown.edu/resources/ai/) (Georgetown University)
-- [AI in Education Knowledge Base](https://edtechdev.github.io/aied/)
+- [AI in Education Knowledge Base](https://edtechdev.github.io/aied/) (Doug Holton)
 - [Teaching with AI](https://www.aacu.org/publication/teaching-with-ai) (American Association of Colleges and Universities)
 - [AI Pedagogy Project](https://metalab.harvard.edu/p/ai-pedagogy-project/) (metaLAB at Harvard)
 - [Practical AI](https://gail.wharton.upenn.edu/practical-ai/) (Wharton Generative AI Labs)
