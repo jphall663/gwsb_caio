@@ -14,7 +14,7 @@
 - [Teaching with AI](https://www.aacu.org/publication/teaching-with-ai) (American Association of Colleges and Universities)
 - [AI Pedagogy Project](https://metalab.harvard.edu/p/ai-pedagogy-project/) (metaLAB at Harvard)
 - [Practical AI](https://gail.wharton.upenn.edu/practical-ai/) (Wharton Generative AI Labs)
-- [Primer](https://gail.wharton.upenn.edu/primer/) (Wharton Generative AI Labs)
+  - [Primer Project](https://gail.wharton.upenn.edu/primer/) (Wharton Generative AI Labs)
 
 ## AI in business education and practice
 
